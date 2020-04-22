@@ -1,8 +1,8 @@
 Welcome to the project1-reboot wiki!
 This project (PROJECT-1) is to create a web application of a books review system. The further part of the project is divided into 3 sections:
-1] Search--(taken up by Ravi Vishwanadhula)
-2] Book Page--(taken up by Piyush Jain)
-3] Review Submission---(taken up by Yashwanth Kumar Datta.T)
+1. Search--(taken up by Ravi Vishwanadhula)
+2. Book Page--(taken up by Piyush Jain)
+3. Review Submission---(taken up by Yashwanth Kumar Datta.T)
 
 
 ### 1] SEARCH:
