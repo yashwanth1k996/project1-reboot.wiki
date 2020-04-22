@@ -5,7 +5,7 @@ This project (PROJECT-1) is to create a web application of a books review system
 3. Review Submission---(taken up by Yashwanth Kumar Datta.T)
 
 
-### 1] SEARCH:
+## 1] SEARCH:
 DESIGN:
 Search: 
 Up on successful login, user will be shown a search box to enter author/title/isbn number. 
@@ -27,7 +27,7 @@ If user hase’nt given any input then “Please enter author name or book title
 
 
 
-### 2] BOOK PAGE:
+## 2] BOOK PAGE:
 DESIGN:
 Search: 
 Up on successful login, user will be shown a search box to enter author/title/isbn number. 
@@ -35,11 +35,11 @@ Then results will be shown as per the search made.
 
 Book Page:
 Book selected from the search page will redirect to the book page, where the following details for the book are displayed:
-●Title of the book
-●Author Name
-●ISBN Number
-●Year of Publication
-●Reviews
+* Title of the book
+* Author Name
+* ISBN Number
+* Year of Publication
+* Reviews
 
 Implementation: 
 Search:
@@ -58,7 +58,7 @@ If a user types a string, all the books which has that sting in author/title sho
 If user hase’nt given any input then “Please enter author name or book title or isbn or year” message should be shown.
 
 
-### 3] REVIEW SUBMISSION:
+## 3] REVIEW SUBMISSION:
 DESIGN:
 After the user searches for the selects the book link from the books page he will be directed to his review page where he will be provided with the details of the book along with 5 of top reviews and 3 of the mediocre reviews and 5 of low reviews. He would also have a section to write his own review on the book of he did not give any review for that book so far. 
 
