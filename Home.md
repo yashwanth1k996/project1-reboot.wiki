@@ -31,9 +31,9 @@ After the user searches for the selects the book link from the books page he wil
 3. All the results will be shown as a list with href links. Upon clicking them specific book page will be opened. 
 
 ### Book Page:
-1.Retrieve ISBN Number from the url.
-2.Pass the ISBN number to the book_page function and load the layout page withe the details of the book.
-3.The book page is loaded which shows the details of the book.
+1.Retrieve ISBN Number from the url
+2.Pass the ISBN number to the book_page function and load the layout page withe the details of the book
+3.The book page is loaded which shows the details of the book
 
 ### Review Submission:
 Taking the name of the user and book selected I would create a database and store the name of the user, the selected book, and the review given along with rating. I would use the details in the database to display the other reviews on the book based on the rating. And store the given review in the database linking to his name and the book.
